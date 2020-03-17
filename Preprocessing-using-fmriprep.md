@@ -12,7 +12,6 @@ https://fmriprep.readthedocs.io/en/1.5.4/
 -v /home/user/STUDY/work_fmriprep:/scratch \
 poldracklab/fmriprep:1.5.4 /data /out \
 participant \
---participant_label sub-${sub} \
 --fs-no-reconall \
 --use-syn-sdc \
 -w /scratch
