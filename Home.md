@@ -5,7 +5,7 @@ Mujica-Parodi, Lilianne R., et al. "Diet modulates brain network stability, a bi
 
 In this repository, you can find scripts used for computing the brain network instability biomarker. This repository is specific to the bolus-study (S3.0_Bolus_7T_FMRI_N30). Computing network instabilities from other datasets included in our paper were performed analog to this.
 
-Usage:
+Usage:  
 Deploy the PTAB_network_instab_env.yml conda environment.  
 Preprocessed datasets must be located in the /data/fmriprep/.  
 Run main.sh.  
