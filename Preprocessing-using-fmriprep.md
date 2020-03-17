@@ -2,7 +2,7 @@ Preprocessing of fMRI datasets was performed with *fMRIPrep* 1.5.4,
 which is based on *Nipype* 1.3.1.
 https://fmriprep.readthedocs.io/en/1.5.4/
 
-**Command used for execution**<br>
+**Command used**<br>
 ```bash
 -u 2007:2007 \
 -v /home/user/STUDY/tools/utils/license.txt:/opt/freesurfer/license.txt:ro \
