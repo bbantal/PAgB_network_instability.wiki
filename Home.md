@@ -8,7 +8,8 @@ In this repository, you can find scripts used for computing the brain network in
 
 ### Usage:  
 Deploy the PTAB_network_instab_env.yml conda environment  
-Preprocessed datasets must be located in /data/fmriprep/  
+Preprocessed datasets must be located in /data/fmriprep/
+Define all subjects in main.sh   
 Run main.sh  
 Outputs will be located in /data/
 
