@@ -1,5 +1,4 @@
-Results come from preprocessing
-performed using *fMRIPrep* 1.5.4,
+Preprocessing of fMRI datasets was performed with *fMRIPrep* 1.5.4,
 which is based on *Nipype* 1.3.1.
 https://fmriprep.readthedocs.io/en/1.5.4/
 
