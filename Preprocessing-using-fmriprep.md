@@ -77,4 +77,4 @@ Wang, Sijia, Daniel J. Peterson, J. C. Gatenby, Wenbin Li, Thomas J. Grabowski, 
 
 Zhang, Y., M. Brady, and S. Smith. 2001. “Segmentation of Brain MR Images Through a Hidden Markov Random Field Model and the Expectation-Maximization Algorithm.” IEEE Transactions on Medical Imaging 20 (1): 45–57. https://doi.org/10.1109/42.906424.
 
-[[Back to overview|Overview]]
+[[Back to home|Home]]
