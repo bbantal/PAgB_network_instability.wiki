@@ -11,10 +11,10 @@ Preprocessed datasets must be located in the /data/fmriprep/.
 Run main.sh.  
 Outputs will be located in /data/.
 
-For more details:
-[[Preprocessing using fmriprep|Preprocessing using fmriprep]]
-[[Computation of time-series|Computation of time-series]]
-[[Computation of brain network instabilities|Computation of brain network instabilities]]
-[[Statistical analysis|Statistical analysis]]
+For more details:  
+[[Preprocessing using fmriprep|Preprocessing using fmriprep]]  
+[[Computation of time-series|Computation of time-series]]  
+[[Computation of brain network instabilities|Computation of brain network instabilities]]  
+[[Statistical analysis|Statistical analysis]]  
 
 Contact: Botond Antal (botond_antal@stonybrook.edu)
