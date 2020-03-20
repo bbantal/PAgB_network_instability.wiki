@@ -5,7 +5,7 @@ https://fmriprep.readthedocs.io/en/1.5.4/
 **Command used**<br>
 ```bash
 -u 2007:2007 \
--v /home/user/PAgB_network_instability/tools/utils/license.txt:/opt/freesurfer/license.txt:ro \
+-v /home/user/PAgB_network_instability/utils/license.txt:/opt/freesurfer/license.txt:ro \
 -v /home/user/PAgB_network_instability/data/S3_bolus_dataset/:/data:ro \
 -v /home/user/PAgB_network_instability/data/:/out \
 -v /home/user/PAgB_network_instability/data/work:/scratch \
