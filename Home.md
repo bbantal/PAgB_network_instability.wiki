@@ -9,7 +9,7 @@ This repository contains all scripts used for computing brain network instabilit
 All datasets are located at Data Archive for the Brain Initiative (DABI; https://dabi.loni.usc.edu/explore/project/42) in the Protecting the Aging Brain (PAgB) Project 1926781 repository
 
 ### Usage:
-Clone this github repo
+Clone this github repo. 
 Preprocessed datasets using fmriprep must be located in /data/fmriprep/ 
 Deploy the PTAB_network_instab_env.yml conda environment located in /code/  
 Define all subjects in main.sh   
