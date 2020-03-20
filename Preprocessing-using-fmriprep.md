@@ -6,8 +6,8 @@ https://fmriprep.readthedocs.io/en/1.5.4/
 ```bash
 -u 2007:2007 \
 -v /home/user/STUDY/tools/utils/license.txt:/opt/freesurfer/license.txt:ro \
--v /home/user/STUDY/data/BIDS/:/data:ro \
--v /home/user/STUDY/data/after_preprocessing:/out \
+-v /home/user/STUDY/data/S3_bolus_dataset/:/data:ro \
+-v /home/user/STUDY/data/:/out \
 -v /home/user/STUDY/work_fmriprep:/scratch \
 poldracklab/fmriprep:1.5.4 /data /out \
 participant \
