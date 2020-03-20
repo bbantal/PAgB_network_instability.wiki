@@ -6,7 +6,7 @@ link: https://www.pnas.org/content/early/2020/03/02/1913042117
 
 This repository contains all scripts used for computing brain network instability. This code is specific to the bolus-study dataset (S3.0_Bolus_7T_FMRI_N30). Computing network instabilities from other datasets included in our paper were performed analog to these methods shown here.
 
-All datasets are located at Data Archive for the Brain Initiative (DABI; https://dabi.loni.usc.edu/explore/project/42) in the Protecting the Aging Brain (PAgB) Project 1926781 repository
+All datasets are located at Data Archive for the Brain Initiative (DABI; https://dabi.loni.usc.edu/explore/project/42) in the Protecting the Aging Brain (PAgB) Project 1926781 repository.
 
 ### Usage:
 Clone this github repo  
