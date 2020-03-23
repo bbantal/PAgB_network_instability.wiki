@@ -4,7 +4,7 @@ This repository is associated with the following article:
 **_Mujica-Parodi, Lilianne R., et al. "Diet modulates brain network stability, a biomarker for brain aging, in young adults." Proceedings of the National Academy of Sciences (2020)._**  
 link: https://www.pnas.org/content/early/2020/03/02/1913042117
 
-This repository contains all scripts used for computing brain network instability. This code is specific to the bolus-study dataset (S3.0_Bolus_7T_FMRI_N30). Computation network instabilities from other datasets included in the paper above was performed analog to these methods shown here.
+This repository contains all scripts used for computing brain network instability. This code is specific to the bolus-study dataset (S3.0_Bolus_7T_FMRI_N30). Computation network instabilities from other datasets included in the paper was performed analog to these methods shown here.
 
 All datasets are located at Data Archive for the Brain Initiative (DABI; https://dabi.loni.usc.edu/explore/project/42) in the Protecting the Aging Brain (PAgB) Project 1926781 repository.
 
