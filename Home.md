@@ -9,12 +9,13 @@ This repository contains all scripts used for computing the brain network instab
 All datasets are located at Data Archive for the Brain Initiative (DABI; https://dabi.loni.usc.edu/explore/project/42) in the Protecting the Aging Brain (PAgB) Project 1926781 repository.
 
 ### System requirements:
+All steps included in this repository can be executed on an average system
+RAM minimum requirement: 8GB  
+Execution time: ~10 minutes per subject on an average system  
+Required software:
 -python 3.8  
 -conda (python package manager)  
 -bash  
-
-RAM requirement: minimum 8GB  
-Execution time: ~10 minutes per subject on an average system
 
 ### Usage:
 Certain python packages are required for execution. These dependencies can be easily set up by deploying the `pagb_network_instab_environment.yml` conda environment located in `/code/`. Visit the [[official site|https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html]] for instructions on how to install a conda environment.
