@@ -19,7 +19,7 @@ Execution time: ~10 minutes per subject on an average system
 ### Usage:
 Certain python packages are required for execution. These dependencies can be easily set up by deploying the pagb_network_instab_environment.yml conda environment located in /code/. Visit the official [[site|https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html]] for instructions on how to install a conda environment.
 
-This pipeline takes preprocessed data as input. Data must be preprocessed with fmriprep, and preprocessing outputs must be located in /data/fmriprep/. By implementing slight modifications in `compute_time_series.py`, this pipeline can be made compatible with other preprocessing tools, as long as bold images and confound regressors are properly provided. If preprocessed data are provided, the pipeline can be executed by simply running the included bash script. Outputs will be located in /data/. Exact steps are the following:
+This pipeline takes preprocessed data as input. Data must be preprocessed with fmriprep, and preprocessing outputs must be located in /data/fmriprep/. By implementing slight modifications in `compute_time_series.py`, this pipeline can be made compatible with other preprocessing tools, as long as bold images and confound regressors are provided properly. Given that preprocessed data are provided, the pipeline can be executed by simply running the included bash script. Outputs will be located in /data/. Exact steps are the following:
 1. Clone this github repository 
 2. Have the preprocessed (by fmriprep) data in /data/fmriprep/.
 3. Define all subjects in main.sh   
