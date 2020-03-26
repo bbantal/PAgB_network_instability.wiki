@@ -9,21 +9,21 @@ This repository contains all scripts used for computing the brain network instab
 All datasets are located at Data Archive for the Brain Initiative (DABI; https://dabi.loni.usc.edu/explore/project/42) in the Protecting the Aging Brain (PAgB) Project 1926781 repository.
 
 ### System requirements:
--python 3.8
--conda (python package manager)
--bash
+-python 3.8 
+-conda (python package manager) 
+-bash 
 
-RAM requirement: minimum 8GB
+RAM requirement: minimum 8GB 
 Execution time: ~10 minutes per subject on an average system
 
 ### Usage:
-Certain python packages are required for execution. These dependencies can be easily set up by deploying the pagb_network_instab_environment.yml conda environment located in /code/. Visit the official [[site|https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html]] for instructions on how to install a conda environment.
+Certain python packages are required for execution. These dependencies can be easily set up by deploying the `pagb_network_instab_environment.yml` conda environment located in `/code/`. Visit the [[official site|https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html]] for instructions on how to install a conda environment.
 
-This pipeline takes preprocessed data as input. Data must be preprocessed with fmriprep, and preprocessing outputs must be located in /data/fmriprep/. By implementing slight modifications in `compute_time_series.py`, this pipeline can be made compatible with other preprocessing tools, as long as bold images and confound regressors are provided properly. Given that preprocessed data are provided, the pipeline can be executed by simply running the included bash script. Outputs will be located in /data/. Exact steps are the following:
+This pipeline takes preprocessed data as input. Data must be preprocessed with fmriprep, and preprocessing outputs must be located in `/data/fmriprep/`. By implementing slight modifications in `compute_time_series.py`, this pipeline can be made compatible with other preprocessing tools, as long as bold images and confound regressors are provided properly. Given that preprocessed data are provided, the pipeline can be executed by simply running the included bash script. Outputs will be located in `/data/`. Exact steps are the following:
 1. Clone this github repository 
-2. Have the preprocessed (by fmriprep) data in /data/fmriprep/.
-3. Define all subjects in main.sh   
-4. Run main.sh  
+2. Have the preprocessed (by fmriprep) data in `/data/fmriprep/`
+3. Define all subjects in `main.sh `  
+4. Run `main.sh ` 
 
 ### For more details:  
 [[Preprocessing using fmriprep|Preprocessing using fmriprep]]  
