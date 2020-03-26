@@ -1,6 +1,6 @@
 # Welcome to the PAgB_network_instability wiki!
 
-### Summary
+### Overview
 This repository belongs to the following article:  
 **_Mujica-Parodi, Lilianne R., et al. "Diet modulates brain network stability, a biomarker for brain aging, in young adults." Proceedings of the National Academy of Sciences (2020)._**  
 link: https://www.pnas.org/content/early/2020/03/02/1913042117
