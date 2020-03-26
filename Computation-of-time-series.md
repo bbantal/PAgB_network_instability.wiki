@@ -1,6 +1,6 @@
 `fMRIprep` performed all standard preprocessing steps and provided inputs for optional downstream preprocessing. A custom python script `compute_time_series.py` was used for additional preprocessing steps and spatial downsampling into ROI space.
 
-This script uses `nilearn`'s (version 6.2.0) methods. Preprocessed BOLD runs were taken as input and the first 20 slices were removed. Next, using `input_data.NiftiLabelsMasker` the following procedures were performed on the time-series (in order): detrending, temporal filtering (low_pass=0.1Hz, high_pass=0.01Hz), confound removal, standardization. Removal of confounds were done orthogonally to temporal filters.
+This script uses methods from `nilearn` python library (version 6.2.0). Preprocessed BOLD runs were taken as input and the first 20 slices were removed. Next, using `input_data.NiftiLabelsMasker` the following procedures were performed on the time-series (in order): detrending, temporal filtering (low_pass=0.1Hz, high_pass=0.01Hz), confound removal, standardization. Removal of confounds were done orthogonally to temporal filters.
 
 Then, time-series were parcelled into a 498 ROI space before calculating correlations in the next steps. The intermediate output was an array of 720x498 (one per run), where time was the first dimension and the second was space. The output was saved in .csv format.
 
