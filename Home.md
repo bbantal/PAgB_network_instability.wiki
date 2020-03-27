@@ -29,10 +29,11 @@ Certain python packages are required for execution. These dependencies can be ea
 
 ### Usage:
 This pipeline takes preprocessed data as input. Data must be preprocessed with fmriprep, and preprocessing outputs must be located in `/data/fmriprep/`. By implementing slight modifications in `compute_time_series.py`, this pipeline can be made compatible with other preprocessing tools, as long as bold images and confound regressors are provided properly. Given that preprocessed data are provided, the pipeline can be executed by simply running the included bash script. Outputs will be located in `/data/`. Exact steps are the following:
-1. Clone this github repository 
+1. Clone this github repository
 2. Have the preprocessed (by fmriprep) data in `/data/fmriprep/`
-3. Define all subjects in `main.sh `  
-4. Run `main.sh ` 
+3. Activate the PAgB conda environment 
+4. Define all subjects in `main.sh `  
+5. Run `main.sh ` 
 
 ### For more details:  
 [[Preprocessing using fmriprep|Preprocessing using fmriprep]]  
