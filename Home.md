@@ -1,4 +1,4 @@
-# Welcome to the PAgB_network_instability wiki!
+# Welcome to the Protecting the Aging Brain (PAgB) - Network Instability wiki!
 
 ### Overview
 This repository belongs to the following article:  
