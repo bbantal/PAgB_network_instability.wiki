@@ -37,7 +37,7 @@ This pipeline takes preprocessed data as input. Data must be preprocessed with f
 
 ### For more details:  
 [[Preprocessing using fmriprep|Preprocessing using fmriprep]]  
-[[Computation of time-series|Computation of time-series]]  
+[[Computation of ROI space time-series|Computation of ROI space time-series]]  
 [[Computation of brain network instabilities|Computation of brain network instabilities]]  
 [[Statistical analysis|Statistical analysis]]  
 
