@@ -4,6 +4,6 @@ This script uses methods from `nilearn` python library (version 6.2.0). Preproce
 
 The output was an array of 720x498 (one array per run), where the first dimension was time and the second was space. Outputs were saved in .csv format.
 
-Confound regressors (such as global signal) that are regressed out can be easily selected by commenting out lines among lines 78-92 in `compute_time_series.py`. _Mujica-Parodi_ et al involved all regressors shown in the code. _Weistuch et al_ involved regressing out global signal from white matter, global signal from csf, and 6 motion regressors.
+Confound regressors (such as global signal) that are regressed out can be easily selected by commenting out lines among lines 78-92 in `compute_time_series.py`. _Mujica-Parodi _ involved all regressors shown in the code. _Weistuch et al_ involved regressing out global signal from white matter, global signal from csf, and 6 motion regressors.
 
 [[Back to Home|Home]]
