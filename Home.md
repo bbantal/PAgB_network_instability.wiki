@@ -42,4 +42,4 @@ This pipeline takes preprocessed data as input. Data must be preprocessed with f
 [[Computation of brain network instabilities|Computation of brain network instabilities]]  
 [[Statistical analysis|Statistical analysis]]  
 
-_Contact: Botond Antal (botond_antal@stonybrook.edu)_
+_Contact: Botond Antal (botond.antal@stonybrook.edu)_
